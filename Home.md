@@ -4,6 +4,8 @@
 
 An open world rpg with intense levels of interaction, experienced through the command prompt.
 
+See the Sidebar for relevant, organized pages.
+
 ## What can I do?
 
 At this point there is very little solid functionality, but there are a few basic things you can do.

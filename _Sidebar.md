@@ -1,6 +1,10 @@
 # Pages
 
 - [Home](Home)
+- [Design](Design)
 - [Commands](Commands)
-- [Implemented Systems](Implemented_Systems)
+- [Systems](Systems)
+  - [Inventory](Inventory)
+  - [Magic](Magic)
+- [In Progress Notes](Progress)
   
