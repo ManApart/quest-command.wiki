@@ -4,11 +4,6 @@
 
 An open world rpg with intense levels of interaction, experienced through the command prompt.
 
-This doc covers the overview of Quest Command and is focused on the user/player.
-For in-development feature notes see [the notes](./notes.md). For system and design explanations, see the [creator's readme](./design_doc.md)
-
-
-
 ## What can I do?
 
 At this point there is very little solid functionality, but there are a few basic things you can do.
@@ -28,6 +23,7 @@ You can find and kill a rat, and then use its meat on the range in the nearby fa
 You can also pipe commands together using `&&`.
 
 Here are some example commands you can run:
+
 - `w && use tinder on tree && use apple on tree`
 - `w && use tinder on tree && bag && pickup apple && bag && use apple on tree`
 - `travel tree && climb tree`
