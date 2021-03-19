@@ -2,5 +2,5 @@
 
 These systems may have limited content and are probably really buggy, but __should__ work today.
 
-- [Inventory](inventory.md)
+- [Inventory](inventory)
 - [Magic](/systems/magic.md)
