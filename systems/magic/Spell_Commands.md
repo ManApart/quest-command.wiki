@@ -2,9 +2,6 @@
 
 ## Command List
 
-
-Spell Commands:
-
 Category | Command | Description | Usages
  --- | --- | --- | --- 
  Air | Adrenaline | Increase how fast you can attack. | <br/>`Cast Adrenaline <amount> for <duration> on *<targets>` - Increase action point gain. The higher the amount, faster the action point gain. Hindered by encumbrance and enhanced by higher agility.
