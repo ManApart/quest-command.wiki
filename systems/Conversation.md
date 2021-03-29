@@ -8,11 +8,11 @@ If there are multiple possible dialogue matches (or multiple sets of results wit
 
 Results can be created as so:
 
-| Keyword      | Type                           | Use                                                                                                      |
-| ------------ | ------------------------------ | -------------------------------------------------------------------------------------------------------- |
-| `resultLine` | String                         | The line that should be posted in a new Dialogue Event                                                   |
-| `result`     | (Conversation) -> Event)       | A single result event. Used in most cases if the event should be something other than a line of dialogue |
-| `results`    | (Conversation) -> List<Event>) | A result set that fires multiple events, for more advanced responses                                     |
+| Keyword      | Type                             | Use                                                                                                      |
+| ------------ | -------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `resultLine` | `String`                         | The line that should be posted in a new Dialogue Event                                                   |
+| `result`     | `(Conversation) -> Event)`       | A single result event. Used in most cases if the event should be something other than a line of dialogue |
+| `results`    | `(Conversation) -> List<Event>`) | A result set that fires multiple events, for more advanced responses                                     |
 
 A number of helper / convenience extension functions can be found in the `DialogueBuilder` file, which can help make criteria less verbose.
 
