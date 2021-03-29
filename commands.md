@@ -9,13 +9,13 @@ Below is the generated manual for all commands in the game.
 
 ### 
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
   |  | Called when no other command is present | This is the manual for an Unknown Command
 
 ### Character
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Quest | Quest, Quests, Journal, Q | View your active and completed Quests. | <br/>`Quest active` - View active Quests.<br/>`Quest all` - View all quests.<br/>`Quest <quest>` - View entries for a specific quest.
  Rest | Rest, Sleep, Camp, rs | Rest and regain your stamina. | <br/>`Rest` - Rest for an hour.<br/>`Rest <duration>` - Rest for a set amount of time.
@@ -23,7 +23,7 @@ Command | Aliases | Description | Usages
 
 ### Combat
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Block | Block | Attempt to block a blow. | <br/>`Block <direction> with <hand>` - Attempt to block a direction with the item in your left/right hand. (Only works in battle).<br/>	You stop blocking next time you choose an action.
  Cast | Cast, word, c | Speak a word of power. | <br/>`word list` - list known words.<br/>`word <word>` - view the manual for that word.<br/>`Cast <word> <word args> on *<target>` - cast a spell with specific arguments on a target<br/>	Simple Example:<br/>		'Cast shard 5 on bandit'. This would cast an ice shard with 5 points of damage at a random body part of the bandit.<br/>	Complicated Example:<br/>		'Cast shard 5 on left arm chest of bandit and head of rat'. This would cast an ice shard with five damage at the left arm of the bandit, another at the bandit's chest, and a third at the head of the rat.
@@ -32,7 +32,7 @@ Command | Aliases | Description | Usages
 
 ### Crafting
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Cook | Cook, Bake | Cook food | <br/>`Cook <ingredient>, <ingredient2> on <range>` - Cook one or more ingredients on a range.
  Craft | Craft, Make, Build | Craft a recipe you know | <br/>`Craft <Recipe>` - Craft a recipe.
@@ -40,7 +40,7 @@ Command | Aliases | Description | Usages
 
 ### Debugging
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  History | History | History: <br/>View the chat history. | <br/>`History` - View the recent chat history.<br/>`History <number>` - View \<number> lines of chat history X<br/>`History responses` - View both commands and responses X
  Time | Time, tm | View the current time. | <br/>`Time` - View the current time.
@@ -48,7 +48,7 @@ Command | Aliases | Description | Usages
 
 ### Explore
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Examine | Examine, Exa, cat | Examine your surroundings in detail. | <br/>`Examine all` - Look more closely at your surroundings. Gives more detailed information than look, based on how perceptive you are.<br/>`Examine <target>` - Look closely at a specific target.
  Look | Look, ls | Observe your surroundings. | <br/>`Look all` - View the objects you can interact with.<br/>`Look <target>` - Look at a specific target.
@@ -56,7 +56,7 @@ Command | Aliases | Description | Usages
 
 ### Interact
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Eat | Eat | Eat an item | <br/>`Eat <item>` - Eat an item
  Nothing | Nothing, Wait, nn | Nothing<br/>Like resting, but less useful.<br/>Nothing \<duration> - Do nothing for a set amount of time. | <br/>`Nothing` - Do Nothing.
@@ -65,7 +65,7 @@ Command | Aliases | Description | Usages
 
 ### Inventory
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Bag | Bag, b, backpack | View and manage your inventory. | <br/>`Bag` - list items in your inventory.<br/>`Bag <target>` - list items in the target's inventory, if possible.
  Drop | Drop, Place | Drop an item from your inventory onto the ground. | <br/>`Drop <item>` - Drop an item an item from your inventory.<br/>`Place <item> at <vector>` - Place the item at a specific place.
@@ -77,7 +77,7 @@ Command | Aliases | Description | Usages
 
 ### System
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Alias | Alias, al | Manage shortcuts for commands. | <br/>`Alias` - list existing aliases.<br/>`Alias create <word> <meaning>` - from now on typing \<word> will be the same as typing \<meaning>.<br/>`Alias delete <word>` - remove that alias.<br/>	Hint: When creating a command you can use a single & to pipe multiple commands together. The single & will be replaced by && when the command is used.
  Be | Be, Play | Be a different character that you have unlocked. | <br/>`Be ls` - List characters in the current game<br/>`Be <name>` - Play as a specific character.
@@ -91,7 +91,7 @@ Command | Aliases | Description | Usages
 
 ### Traveling
 
-Command | Aliases | Description | Usages 
+Command | Aliases | Description | Usages <img width=10000/>
  --- | --- | --- | --- 
  Approach | Approach, forward, advance, app | Move closer to the target. | <br/>`Approach <target>` - Move to the target.<br/>`Approach <target> by <amount>` - Move closer to the target by a certain amount.
  Climb | Climb, cl, scale, descend | Climb over obstacles | <br/>`Climb <part> of <target>` - Climb (onto) the target<br/>`Climb <direction>` - Continue climbing in \<direction><br/>`Climb to <part>` - Climb to \<part><br/>`Climb s` - The s flag silences travel, meaning a minimum amount of output
