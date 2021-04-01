@@ -12,6 +12,7 @@ Quest Command is systems focused to a fault (a classic example of hobby project 
 - [Quests](Quests)
 - [Races](Races)
 - [Stats](Stats)
+- [Time](Time)
 - [Travel](Travel)
 - [Inventory](Inventory)
 - [Magic](Magic)
