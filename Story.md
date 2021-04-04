@@ -4,6 +4,9 @@
 * Realizes that maybe there are other verbs that he’s not capable of thinking of. (NPCs would never think to skin the bark of a tree because that’s not in the game, etc)
 * Magic is based on the understanding of the construct
 
+Avatar - Someone whose origin is not from the game world
+Artisan - A creator or Ripples
+Ripple - A mod, a change in the fabric of the universe
 
 Antagonist
 - female
