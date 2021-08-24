@@ -20,3 +20,17 @@ Make AI run not only during battle, but give it an on-tick listener where it can
 Only evaluate AI for current location
 
 Maybe all command parsing come from AI and if not in battle / command is not an on-tick command, just cycle next ai etc.
+
+
+AI DSL:
+```
+class CommonAI : AIResource {
+    override val values = aiBuilder {
+        ai("name") {
+            inherits = listOf("parent")
+            additional = listOf("action")
+            exclude = listOf("action")
+        }
+    }
+}
+```
