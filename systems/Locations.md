@@ -54,9 +54,9 @@ When specifying a list of targets (items, activators, creatures), you can give j
 
 A location can range from 0 to 10 light. Locations that are outside
 
-## Location Paths
+## Location Routes
 
-Location Paths describe the relationship between locations. They contain
+Location Routes describe the relationship between locations. They contain
 
 - A unique name (Required)
 - A unique name of the location it is adjacent to(Required)
@@ -65,6 +65,8 @@ Location Paths describe the relationship between locations. They contain
   - The attached location will not get a link back if it already has an explicit link or the link is marked with the `oneWay` keyword.
 - A parent name - used only in descriptions (ex: Blue Cave is part of Kanbara Wilds)
 - Restricted - locations are visible but can't be traveled to (for things like climbing trees or opening doors)
+
+
 
 ## Atmospheric Effects
 

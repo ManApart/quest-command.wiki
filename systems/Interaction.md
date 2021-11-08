@@ -12,13 +12,15 @@
 Skill check based on
 - Perception: the current level of the skill
 - Atmosphere can decrease perception (night, water, caves, etc)
-- Clarity is perception x 10
+  - light level, obscurity level
+- Clarity is perception x 10 - atmosphere effects
 - Stealth level of the object being examined
     - Stealth is increased by
     - Sneak level
     - Size of object
     - Items equipped
     - Effects 
+    - moved recently
 - Conditional stealth effects: black adds stealth at night, but not day. Royal gown adds stealth at a nobility party but not out in the woods
 - The difficulty of the examine task
 
