@@ -2,7 +2,7 @@
 
 - [Story](Story)
 - [Home](Home)
-- [WebLimitations](WebLimitations)
+- [WaysToPlay](WaysToPlay)
 - [Commands](Commands)
 - [Progress](Progress)
 - [Design](Design)
