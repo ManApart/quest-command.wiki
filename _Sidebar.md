@@ -2,7 +2,7 @@
 
 - [Story](Story)
 - [Home](Home)
-- [WaysToPlay](WaysToPlay)
+- [Ways To Play](WaysToPlay)
 - [Commands](Commands)
 - [Progress](Progress)
 - [Design](Design)
