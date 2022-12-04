@@ -34,3 +34,35 @@ class CommonAI : AIResource {
     }
 }
 ```
+
+## Approaches
+
+### Goals for AI
+
+Easy to expand. Modular and orthogonal
+
+Dynamic to world changes
+
+Can be influenced by player actions and charisma
+
+Feeds into and affected by conversation where possible
+
+
+### Knowledge Finder DSL
+
+Overly complicated DSL
+
+Knowledge is ambiguous
+
+
+### Goal Based
+
+Goal has steps or sub goals.
+
+Goals can be re-evaluated based on events (combat, theft, etc)
+
+Goals have triggers + conditionals to fire
+
+Goals have priority
+
+Would need separate conversation handle
