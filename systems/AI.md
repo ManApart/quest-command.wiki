@@ -66,3 +66,20 @@ Goals have triggers + conditionals to fire
 Goals have priority
 
 Would need separate conversation handle
+
+
+### Next Steps
+
+Make conversations not nested but just tags for the result line
+
+Remove Knowledge finders
+
+Remove Relationships
+
+Just use simple subject instead of subject?
+
+Cleanup mind / knows, see if can simplify
+
+Work on AI DSL
+
+Create DSL for goals and for AI actions
