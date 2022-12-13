@@ -72,14 +72,38 @@ Would need separate conversation handle
 
 Make conversations not nested but just tags for the result line
 
-Remove Knowledge finders
-
-Remove Relationships
-
-Just use simple subject instead of subject?
-
 Cleanup mind / knows, see if can simplify
 
 Work on AI DSL
 
 Create DSL for goals and for AI actions
+
+
+Facts: add properties
+- Use for things like hometown / owned by?
+
+
+Mind has no goal ->
+determine goal
+
+Mind has a goal
+-> check for higher priority goal
+
+Goals have plans
+Plans are made up of sub goals and actions
+plans are followed sequentially until goal complete
+on goal complete, remove goal
+
+ai action should not have priority, only goals
+
+
+Desire decision tree decides which desire takes precedence
+Can desire tree depend on the agenda tree being built first?
+- if yes, make compile time dependency
+- if no, make reference by string and build test
+
+Agenda is built seperatly and is a composable set of instructions to accomplish a desire
+
+When the AI picks a new goal, desire and agenda are combined to create a working plan
+
+

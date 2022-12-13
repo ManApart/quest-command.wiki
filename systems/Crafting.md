@@ -84,3 +84,13 @@ Ideas
   - Burn if not enough skill (first warn), consume ingredients
   - Gain xp for cooking
 - Current manner of matching recipes with ingredients has a possible bug that the order of ingredients in an inventory could determine whether a recipe could be used or not - write a test and fix it
+
+
+## Materials
+
+Body parts can have a material
+If none, revert to material for whole body?
+
+Properties like hardness, smoothness, etc.
+Materials are singletons (one reference from anywhere, by id)
+Crafting and combining takes the material for the body, not the previous items
