@@ -1,5 +1,11 @@
 # AI
 
+The AI system is designed to meet the following goals
+- Be as powerful as possible
+    - Able to express any desired behavior / directed for a specific quest or situation
+    - Doesn't do anything unique from player actions. All posted events are shared with player events. (Reuse events for better simulation cohesion)
+    - Modular and emergent. "Decisions" should be easy to be reused and combined in other ways. Should be addative 
+
 ## General Thoughts
 
 Rat AI

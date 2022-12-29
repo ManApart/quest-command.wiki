@@ -1,10 +1,5 @@
 # Jump
 
-Calc distance to target. X dist + positive y dist. If y is negative, that subtracts from jump distance
-Calc possible fall damage only based on negative y
+Allows you to jump over objects, jump down to a lower location or off an object.
 
-jump to vector
-- can't jump beyond strength (encumberance, height, distance)
-
-dismount - give location of parent
-jump - give location of parent
+Jumping is affected by your current encumberance level.

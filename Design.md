@@ -12,13 +12,7 @@ Create a world more interactive than Skyrim by trading presentation layer for hi
   - Content should be as concise as possible without losing clarity
   - Everything should have a reasonable default
   - Content creators should only need to specify what makes an item etc unique
-- Command/Event/Listener model
-  - Commands simply parse / understand user input and then create events
-  - Commands do not handle or change state
-  - Commands should be unknown to game state, events, and logic
-  - Commands can do state checks for convenience / clarification, but actual validation (can a player rest) should be done by listeners. If needbe, make the command's event an 'attempt event'
-  - All intents and actions are created through events
-  - Listeners subscribe to individual events, update gamestate and print to console.
+
   
 ## General Design Notes
 
@@ -42,6 +36,12 @@ Design note
 - All print statements should end in a period
 - Commands' main keyword is capitalized. Aliases are lower case
 
+
+### Wiki Design Notes
+
+The wiki should document implemented or semi-implemented behavior. For TODOs and planning, other tools should be used (github issues, joplin, etc). This allows the wiki to be more player focused and have less of a mix of true and not yet true information.
+
+The wiki should avoid code if at all possible. This helps prevent code rot and keeps a more consistant focus on high level, human friendly explinations and "whys" instead of "whats".
 
 ## Testing
 
