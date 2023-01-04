@@ -54,13 +54,6 @@ Can be influenced by player actions and charisma
 Feeds into and affected by conversation where possible
 
 
-### Knowledge Finder DSL
-
-Overly complicated DSL
-
-Knowledge is ambiguous
-
-
 ### Goal Based
 
 Goal has steps or sub goals.
@@ -73,19 +66,5 @@ Goals have priority
 
 Would need separate conversation handle
 
+-------------
 
-### Next Steps
-
-Make conversations not nested but just tags for the result line
-
-
-Facts: add properties
-- Use for things like hometown / owned by?
-
-
-
---------------
-
-Rat retreats
-
-ai interaction with quests

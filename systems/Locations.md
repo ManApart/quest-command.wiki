@@ -12,60 +12,66 @@ Location Nodes contain the spacial relationship data for a location, as opposed 
 
 Location Node names must be unique within their parent network.
 
+```
+network("Kanbara Countryside") {
+  locationNode("Kanbara Road") {
+      connection("Northern Woods", y = 10)
+  }
+}
+```
 
-```
-  {
-    "name": "Kanbara Wall",
-    "locationName": "Kanbara Wall",
-    "parent": "Kanbara",
-    "locations": [
-      {
-        "name": "Guard Post",
-        "position": {
-          "x": -1
-        }
-      }
-    ]
-  },
-```
+## Location Connections
+TODO - outdated
+
+Location Connections describe the relationship between locations.
+
+Connections contain at least some of the following
+- A unique name of the location it's connecting to (from the parent node it's described in
+- Optionally a position relative to the current location
+- At runtime, the attached location will get a reference back to the current location with the proper position so that they can be referenced either way
+- The attached location will not get a link back if it already has an explicit link or the link is marked as one way
+- An orirgin/destination point, for arriving/departing from a specific place
+- Restricted - locations are visible but can't be traveled to (for things like climbing trees or opening doors)
+-connections can be hidden, and so not show up initially
 
 ## Locations
 
-Locations describe an area and contain
+### Location DSL
 
-- A unique name (Required)
+Locations in the dsl are more like recipes until they're "instantiated" by the location nodes. Locations describe an area and contain
+
+- A unique name
 - A description
 - A list of items
 - A list of activators
 - A list of creatures
-- Possibly a body part, if this is a location within a body
+- Weather, etc
 
-Location names must be globally unique.
+When specifying a list of targets (items, activators, creatures), you can give just their name, or their name and location within the location. This is just a string of flavor text used for the look command.
 
-When specifying a list of targets (items, activators, creatures), you can give just their name, or their name and location within the location. This is just a string of flavor text used for the look command:
 ```
-{
-    "name": "Apple",
-    "location": "at the base of the tree"
+location("Apple Tree") {
+    extends("Outside")
+    material("Plant")
+    description("The tree's leaves rustle in the wind, dusting it with the smell of apples.")
+    sound(1, "the soft rustle of many leaves")
+    activator("Apple Tree")
+    item("Apple") {
+        location("high in the branches")
+        z(15)
+    }
+    item("Apple") {
+        location("at the base of the tree")
+    }
+    item("Dulled Hatchet") {
+        location("leaning against the tree")
+    }
 }
 ```
 
 ### Day Night Cycle
 
 A location can range from 0 to 10 light. Locations that are outside
-
-## Location Routes
-
-Location Routes describe the relationship between locations. They contain
-
-- A unique name (Required)
-- A unique name of the location it is adjacent to(Required)
-  - For each attached location, optionally a position relative to the current location
-  - When parsed, the attached location will get a reference back to the current location with the proper position so that they can be referenced either way
-  - The attached location will not get a link back if it already has an explicit link or the link is marked with the `oneWay` keyword.
-- A parent name - used only in descriptions (ex: Blue Cave is part of Kanbara Wilds)
-- Restricted - locations are visible but can't be traveled to (for things like climbing trees or opening doors)
-
 
 
 ## Atmospheric Effects
@@ -127,7 +133,6 @@ On Scope Remove, check any target that previously had that support Parent. Remov
 A falling item should fall the the scene’s lower z boundary. This is 0 by default unless there is a below connection
 Double check that on move to a boundary changes scene - make this work for all targets
 When things fall to the lower boundary, the move listener should naturally move them to the scene below
-
 
 ### Other
 

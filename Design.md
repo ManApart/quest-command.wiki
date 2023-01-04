@@ -36,12 +36,11 @@ Design note
 - All print statements should end in a period
 - Commands' main keyword is capitalized. Aliases are lower case
 
-
 ### Wiki Design Notes
 
 The wiki should document implemented or semi-implemented behavior. For TODOs and planning, other tools should be used (github issues, joplin, etc). This allows the wiki to be more player focused and have less of a mix of true and not yet true information.
 
-The wiki should avoid code if at all possible. This helps prevent code rot and keeps a more consistant focus on high level, human friendly explinations and "whys" instead of "whats".
+The wiki should avoid code if at all possible. This helps prevent code rot and keeps a more consistant focus on high level, human friendly explinations and "whys" instead of "whats". In the case of the DSLs it may make sense to provide some documentation / examples, but it should be done with care.
 
 ## Testing
 
