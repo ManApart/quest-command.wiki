@@ -98,3 +98,5 @@ Crafting and combining takes the material for the body, not the previous items
 
 element interaction with materials
 
+Tree should be climbing the body, not new locations
+

@@ -21,19 +21,10 @@ Only evaluate AI for current location
 
 Maybe all command parsing come from AI and if not in battle / command is not an on-tick command, just cycle next ai etc.
 
+Desires only dictate _what_ will be done. NOT _how_ it will be done.
 
-AI DSL:
-```
-class CommonAI : AIResource {
-    override val values = aiBuilder {
-        ai("name") {
-            inherits = listOf("parent")
-            additional = listOf("action")
-            exclude = listOf("action")
-        }
-    }
-}
-```
+Agendas don't include any choices, merely the implementation details of how to accomplish a given goal. If the coal cannot be completed, returning a null event will trigger the ai to re-evaluate its goals
+
 
 ## Approaches
 
@@ -48,11 +39,6 @@ Can be influenced by player actions and charisma
 Feeds into and affected by conversation where possible
 
 
-### Knowledge Finder DSL
-
-Overly complicated DSL
-
-Knowledge is ambiguous
 
 
 ### Goal Based
@@ -83,3 +69,6 @@ Facts: add properties
 Rat retreats
 
 ai interaction with quests
+
+
+upgrade gradle / kotlin
