@@ -46,14 +46,17 @@ The web version has a number of pros and cons over the Java Jar version. You can
 
 Pros
 - Play instantly and easily without a download
-- Fast Load and startup time
+- Startup time
 - Tab complete
 - Play [multiplayer](https://github.com/ManApart/quest-command/wiki/Multiplayer) against someone hosting a server, just like in the jar version
 
 Cons
-- No saving or loading (if playing multiplayer, the host server can still save and load)
-- Reduced performance (shouldn't be noticable)
+- Saving or loading is very slow at the moment as the current web saving is implemented in a non performant way
+  - If playing multiplayer, the host server is responsible for save and load
+  - There should be plenty of room to optimize web saving in the future
+- Reduced performance (shouldn't be noticeable)
 - Less tested and polished: when I ported to web some functions needed to be reimplemented in js and may not be one to one to the jar version
+- All tests run against the JVM version, so again web specific functionality doesn't have as many grantees
 
 
 You can also clone the repo and test/run the browser version by running `gradlew jsBrowserDevelopmentRun`
