@@ -50,6 +50,7 @@ Locations in the dsl are more like recipes until they're "instantiated" by the l
 When specifying a list of targets (items, activators, creatures), you can give just their name, or their name and location within the location. This is just a string of flavor text used for the look command.
 
 ```
+
 location("Apple Tree") {
     extends("Outside")
     material("Plant")

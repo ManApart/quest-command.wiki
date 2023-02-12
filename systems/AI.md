@@ -27,19 +27,10 @@ Only evaluate AI for current location
 
 Maybe all command parsing come from AI and if not in battle / command is not an on-tick command, just cycle next ai etc.
 
+Desires only dictate _what_ will be done. NOT _how_ it will be done.
 
-AI DSL:
-```
-class CommonAI : AIResource {
-    override val values = aiBuilder {
-        ai("name") {
-            inherits = listOf("parent")
-            additional = listOf("action")
-            exclude = listOf("action")
-        }
-    }
-}
-```
+Agendas don't include any choices, merely the implementation details of how to accomplish a given goal. If the coal cannot be completed, returning a null event will trigger the ai to re-evaluate its goals
+
 
 ## Approaches
 
@@ -53,18 +44,18 @@ Can be influenced by player actions and charisma
 
 Feeds into and affected by conversation where possible
 
+### Next Steps
 
-### Goal Based
+Make conversations not nested but just tags for the result line
 
-Goal has steps or sub goals.
 
-Goals can be re-evaluated based on events (combat, theft, etc)
+Facts: add properties
+- Use for things like hometown / owned by?
 
-Goals have triggers + conditionals to fire
 
-Goals have priority
+Rat retreats
 
-Would need separate conversation handle
+ai interaction with quests
 
--------------
 
+upgrade gradle / kotlin
