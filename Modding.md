@@ -2,7 +2,7 @@
 
 Quest Command now supports basic modding functionality.
 
-Currently you can use mods to add new items, activators, creatures, agendas (ai) conversations, locations etc. Editing vanilla things, or having one mod modify another is not yet supported.
+Currently you can use mods to add new event listeners, items, activators, creatures, agendas (ai) conversations, locations etc. Editing vanilla things, or having one mod modify another is not yet supported.
 
 Only the JVM version of the game can be modded. That said, since the server version is JVM, if your server uses the latest Quest Command, you can mod the server and other clients can connect to that and use mods through the server. (If the server loads the mods, the clients will be able to use them; mods only need to be installed server-side).
 
