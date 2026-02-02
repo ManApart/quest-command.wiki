@@ -46,20 +46,28 @@ The web version has a number of pros and cons over the Java Jar version. You can
 
 Pros
 - Play instantly and easily without a download
-- Startup time
+- Startup time is nearly instant
 - Tab complete
 - Play [multiplayer](https://github.com/ManApart/quest-command/wiki/Multiplayer) against someone hosting a server, just like in the jar version
 
 Cons
 - Saving or loading is very slow at the moment as the current web saving is implemented in a non performant way
-  - If playing multiplayer, the host server is responsible for save and load
+  - If playing multiplayer, the host server is responsible for save and load, so this isn't an issue
   - There should be plenty of room to optimize web saving in the future
 - Reduced performance (shouldn't be noticeable)
 - Less tested and polished: when I ported to web some functions needed to be reimplemented in js and may not be one to one to the jar version
 - All tests run against the JVM version, so again web specific functionality doesn't have as many grantees
 
+> Note: The web version has a `Refresh` button. This tells the service worker to clear its caches. This is used to fetch the latest version of the app in the case that the PWA (see below) or web version has cached code, but you want the latest version of the app.
 
 You can also clone the repo and test/run the browser version by running `gradlew jsBrowserDevelopmentRun`
+
+## Mobile: Progressive Web App (PWA)
+
+The best way to play on Android/IOS is to use the PWA (this replaces the old and clunky [android app](https://github.com/ManApart/quest-command-mobile)).
+
+Installing the app makes the web version of the app available offline, so that you can play it without an internet connection.
+
 
 
 
